@@ -11,7 +11,7 @@
 <p align="left">
 </p>
 
-- 🔭 I’m currently working on some **Backend stuffs and SpidermanVerse.**
+- 🔭 I’m currently working on some **Backend stuffs and AI Automation .**
 - 🌱 I’m currently learning **Spring Boot & Spring AI .**
 
  INTERSHIPS
