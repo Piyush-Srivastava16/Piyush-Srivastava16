@@ -174,6 +174,8 @@ Building scalable backend systems, intelligent AI solutions, and automation work
 <img src="https://komarev.com/ghpvc/?username=piyush-srivastava16&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
 
 <br/>
+![](githubgif.gif)
+
 
 <a href="https://piyush-srivastava.netlify.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
@@ -330,7 +332,7 @@ Beyond using AI tools, I also build plugins and integrations for AI-powered deve
 
 📧 **Email:** piyushsrivastava7275@gmail.com
 
-🌐 **Portfolio:** [Visit My Portfolio](https://piyush-srivastava.netlify.app/)
+🌐 **Portfolio:** [Visit My Portfolio](https://piyush-srivastava16.netlify.app/)
 
 💻 **GitHub:** [@piyush-srivastava16](https://github.com/piyush-srivastava16)
 
