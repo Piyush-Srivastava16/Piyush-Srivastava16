@@ -1,19 +1,9 @@
-<!-- <h1 align="center">Hi 👋, I'm PIYUSH SRIVASTAVA</h1>
+<h1 align="center">Hi 👋, I'm PIYUSH SRIVASTAVA</h1>
 <h3 align="center">Java full stack developer || Ai Automation || AI/ML </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=piyush-srivastava16&label=Profile%20views&color=0e75b6&style=flat" alt="piyush-srivastava16" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=piyush-srivastava16" alt="piyush-srivastava16" /></a> </p> -->
-
-<p>
-  <img src="banner.svg" width="100%" alt="Piyush Srivastava. Java full stack developer, AI automation, AI/ML. Building backend systems and AI automation. Learning Spring Boot and Spring AI.">
-</p>
- 
-I build Spring Boot APIs, put React frontends on them, and use AI to automate the repetitive parts. Right now I'm going deeper into **Spring Boot** and **Spring AI**.
- 
-Reach me at **piyushsrivastava7275@gmail.com**
-
-<img src="https://komarev.com/ghpvc/?username=piyush-srivastava16&label=Profile%20views&color=16324F&style=flat" alt="Profile view counter">
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=piyush-srivastava16" alt="piyush-srivastava16" /></a> </p>
  
 <!-- Portfolio and LeetCode: remove this comment wrapper to show them
 [Portfolio](https://piyush-srivastava.netlify.app/) | [LeetCode](https://leetcode.com/u/_Piyush_Srivastava_/)
