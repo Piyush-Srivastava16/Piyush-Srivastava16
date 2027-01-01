@@ -27,7 +27,7 @@
 * Artificial Intelligence & Machine learning intern, EDUNET FOUNDATION x IBM
 * Foundation OF AI intern, EDUNET FUNDATION x MICROSOFT
 
--  - 👨‍💻 All of my projects are available at [https://piyush-srivastava.netlify.app/](https://piyush-srivastava.netlify.app/)
+-  - 👨‍💻 All of my projects are available at [https://piyush-srivastava.netlify.app/](https://piyush-srivastava16.netlify.app/)
 
 - 📫 How to reach me **piyushsrivastava7275@gmail.com**
 
