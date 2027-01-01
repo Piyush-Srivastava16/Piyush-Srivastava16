@@ -12,6 +12,8 @@
 I build Spring Boot APIs, put React frontends on them, and use AI to automate the repetitive parts. Right now I'm going deeper into **Spring Boot** and **Spring AI**.
  
 Reach me at **piyushsrivastava7275@gmail.com**
+
+<img src="https://komarev.com/ghpvc/?username=piyush-srivastava16&label=Profile%20views&color=16324F&style=flat" alt="Profile view counter">
  
 <!-- Portfolio and LeetCode: remove this comment wrapper to show them
 [Portfolio](https://piyush-srivastava.netlify.app/) | [LeetCode](https://leetcode.com/u/_Piyush_Srivastava_/)
