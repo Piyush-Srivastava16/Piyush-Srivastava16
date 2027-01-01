@@ -160,8 +160,10 @@ EDUNET FOUNDATION × MICROSOFT — Foundation of AI Intern
 </div> -->
 
 
-
+![](githubgif.gif)
+<h3 align="left">Connect with me:</h3>
 <div align="center">
+ 
 
 # 👋 Hey, I'm Piyush Srivastava
 
@@ -174,8 +176,6 @@ Building scalable backend systems, intelligent AI solutions, and automation work
 <img src="https://komarev.com/ghpvc/?username=piyush-srivastava16&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
 
 <br/>
-![](githubgif.gif)
-
 
 <a href="https://piyush-srivastava.netlify.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
